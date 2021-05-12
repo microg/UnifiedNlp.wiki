@@ -25,7 +25,7 @@ Local location provider for GSM cells. It works offline by downloading freely li
 Uses the Mozilla Location Service to resolve user location. The coverage is OK. Only the cell tower database is free.
 
 ### OpenWlanMapNlpBackend | *Last updated: 2015* | [GitHub](https://github.com/microg/OpenWlanMapNlpBackend)
-Uses OpenWlanMap.org to resolve user location but the NLP backend did not reach release-quality, yet. Users interested in a freely licensed and downloadable database for offline use should stick with openBmap for now.
+Uses OpenWlanMap.org to resolve user location but the NLP backend did not reach release-quality, yet. Users interested in a freely licensed and downloadable database for offline use should stick with Radiocells for now.
 
 ### Radiocells.org UnifiedNlp Backend | [F-Droid](https://f-droid.org/packages/org.openbmap.unifiedNlp/) | [GitHub](https://github.com/wish7code/org.openbmap.unifiedNlpProvider)
 Uses [Radiocells.org](https://radiocells.org/) to resolve user location. Community-created, freely licensed database that can optionally be downloaded for offline operation. The coverage [varies from country to country](https://radiocells.org/stats/countries) (it's best in central Europe).
