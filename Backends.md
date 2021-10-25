@@ -18,7 +18,7 @@ Local opencellid based location provider backend. Has been surpassed by LocalGSM
 ### LocalWifiNlpBackend | [F-Droid](https://f-droid.org/packages/org.fitchfamily.android.wifi_backend) | [GitHub](https://github.com/n76/wifi_backend)
 Local location provider for Wi-Fi APs using on-phone generated database.
 
-### LocalGSMBackend | [F-Droid](https://f-droid.org/packages/org.fitchfamily.android.gsmlocation) | [GitHub](https://github.com/n76/Local-GSM-Backend)
+### LocalGSMBackend | [F-Droid](https://f-droid.org/packages/org.fitchfamily.android.gsmlocation) | [GitHub](https://gitlab.com/deveee/Local-GSM-Backend)
 Local location provider for GSM cells. It works offline by downloading freely licensed database files from Mozilla, OpenCellID, or lacells.db.
 
 ### MozillaNlpBackend | [F-Droid](https://f-droid.org/packages/org.microg.nlp.backend.ichnaea/) | [GitHub](https://github.com/microg/IchnaeaNlpBackend)
