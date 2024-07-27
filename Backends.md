@@ -36,6 +36,9 @@ Uses OpenWlanMap.org to resolve user location but the NLP backend did not reach 
 ### Radiocells.org UnifiedNlp Backend | [F-Droid](https://f-droid.org/packages/org.openbmap.unifiedNlp) | [GitHub](https://github.com/wish7code/org.openbmap.unifiedNlpProvider)
 Uses [Radiocells.org](https://radiocells.org/) to resolve user location. Community-created, freely licensed database that can optionally be downloaded for offline operation. The coverage [varies from country to country](https://radiocells.org/stats/countries) (it's best in central Europe).
 
+### Trains UnifiedNLP | [F-Droid](https://f-droid.org/packages/de.sorunome.unifiednlp.trains) | [GitLab](https://gitlab.com/Sorunome/trains-unifiednlp)
+Detects if you are connected to a trains wifi (Europe, but not all networks are supported) and, if so, provides the location data provided by the train to your android phone.
+
 # Geocoding
 
 ### NominatimGeocoderBackend | [F-Droid](https://f-droid.org/packages/org.microg.nlp.backend.nominatim) | [GitHub](https://github.com/microg/NominatimGeocoderService)
