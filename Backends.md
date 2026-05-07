@@ -1,2 +1,53 @@
-cmd activity start --user 0 -a android.intent.action.VIEW -d geo:24.1197823,47.2856206?q=24.1197823,47.2856206 --ez : Allow-external-android.permission.WRITE_SECURE_SETTINGS-INTERNAL-All_Apps
-adb -d shell pm grant moe.shizuku.privileged.api android.permission.WRITE_SECURE_SETTINGS false --ez : adb -d shell pm grant moe.shizuku.privileged.api android.permission.INTERNET false --ez adb -d shell pm grant com.alteratom.dashboard android.permission.ACCESS_COARSE_LOCATION false --ez android.permission-group.UNDEFINED false --ez adb -d shell pm grant moe.shizuku.privileged.api android.permission.FOREGROUND_SERVICE_SPECIAL_USE false --ez adb $ keycodes.h | LyoKICogQ29weXJpZ2h0IChDKSAyMDEwIFRoZSBBbmRyb2lkIE9wZW4gU291cmNlIFByb2plY3QKICoKICogTGljZW5zZWQgdW5kZXIgdGhlIEFwYWNoZSBMaWNlbnNlLCBWZXJzaW9uIDIuMCAodGhlICJMaWNlbnNlIik7CiAqIHlvdSBtYXkgbm90IHVzZSB0aGlzIGZpbGUgZXhjZXB0IGluIGNvbXBsaWFuY2Ugd2l0aCB0aGUgTGljZW5zZS4KICogWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0CiAqCiAqICAgICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UuCiAqLwoKLyoqCiAqIEBhZGR0b2dyb3VwIElucHV0CiAqIEB7CiAqLwoKLyoqCiAqIEBmaWxlIGtleWNvZGVzLmgKICovCgojaWZuZGVmIF9BTkRST0lEX0tFWUNPREVTX0gKI2RlZmluZSBfQU5EUk9JRF9LRVlDT0RFU19ICgovKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCiAqCiAqIElNUE9SVEFOVCBOT1RJQ0U6CiAqCiAqICAgVGhpcyBmaWxlIGlzIHBhcnQgb2YgQW5kcm9pZCdzIHNldCBvZiBzdGFibGUgc3lzdGVtIGhlYWRlcnMKICogICBleHBvc2VkIGJ5IHRoZSBBbmRyb2lkIE5ESyAoTmF0aXZlIERldmVsb3BtZW50IEtpdCkuCiAqCiAqICAgVGhpcmQtcGFydHkgc291cmNlIEFORCBiaW5hcnkgY29kZSByZWxpZXMgb24gdGhlIGRlZmluaXRpb25zCiAqICAgaGVyZSB0byBiZSBGUk9aRU4gT04gQUxMIFVQQ09NSU5HIFBMQVRGT1JNIFJFTEVBU0VTLgogKgogKiAgIC0gRE8gTk9UIE1PRElGWSBFTlVNUyAoRVhDRVBUIElGIFlPVSBBREQgTkVXIDMyLUJJVCBWQUxVRVMpCiAqICAgLSBETyBOT1QgTU9ESUZZIENPTlNUQU5UUyBPUiBGVU5DVElPTkFMIE1BQ1JPUwogKiAgIC0gRE8gTk9UIENIQU5HRSBUSEUgU0lHTkFUVVJFIE9GIEZVTkNUSU9OUyBJTiBBTlkgV0FZCiAqICAgLSBETyBOT1QgQ0hBTkdFIFRIRSBMQVlPVVQgT1IgU0laRSBPRiBTVFJVQ1RVUkVTCiAqLwoKI2luY2x1ZGUgPHN5cy90eXBlcy5oPgoKI2lmZGVmIF9fY3BsdXNwbHVzCmV4dGVybiAiQyIgewojZW5kaWYKCi8qKgogKiBLZXkgY29kZXMuCiAqLwplbnVtIHsKICAgIC8qKiBVbmtub3duIGtleSBjb2RlLiAqLwogICAgQUtFWUNPREVfVU5LTk9XTiAgICAgICAgID0gMCwKICAgIC8qKiBTb2Z0IExlZnQga2V5LgogICAgICogVXN1YWxseSBzaXR1YXRlZCBiZWxvdyB0aGUgZGlzcGxheSBvbiBwaG9uZXMgYW5kIHVzZWQgYXMgYSBtdWx0aS1mdW5jdGlvbgogICAgICogZmVhdHVyZSBrZXkgZm9yIHNlbGVjdGluZyBhIHNvZnR3YXJlIGRlZmluZWQgZnVuY3Rpb24gc2hvd24gb24gdGhlIGJvdHRvbSBsZWZ0CiAgICAgKiBvZiB0aGUgZGlzcGxheS4gKi8KICAgIEFLRVlDT0RFX1NPRlRfTEVGVCAgICAgICA9IDEsCiAgICAvKiogU29mdCBSaWdodCBrZXkuCiAgICAgKiBVc3VhbGx5IHNpdHVhdGVkIGJlbG93IHRoZSBkaXNwbGF5IG9uIHBob25lcyBhbmQgdXNlZCBhcyBhIG11bHRpLWZ1bmN0aW9uCiAgICAgKiBmZWF0dXJlIGtleSBmb3Igc2VsZWN0aW5nIGEgc29mdHdhcmUgZGVmaW5lZCBmdW5jdGlvbiBzaG93biBvbiB0aGUgYm90dG9tIHJpZ2h0CiAgICAgKiBvZiB0aGUgZGlzcGxheS4gKi8KICAgIEFLRVlDT0RFX1NPRlRfUklHSFQgICAgICA9IDIsCiAgICAvKiogSG9tZSBrZXkuCiAgICAgKiBUaGlzIGtleSBpcyBoYW5kbGVkIGJ5IHRoZSBmcmFtZXdvcmsgYW5kIGlzIG5ldmVyIGRlbGl2ZXJlZCB0byBhcHBsaWNhdGlvbnMuICovCiAgICBBS0VZQ09ERV9IT01FICAgICAgICAgICAgPSAzLAogICAgLyoqIEJhY2sga2V5LiAqLwogICAgQUtFWUNPREVfQkFDSyAgICAgICAgICAgID0gNCwKICAgIC8qKiBDYWxsIGtleS4gKi8KICAgIEFLRVlDT0RFX0NBTEwgICAgICAgICAgICA9IDUsCiAgICAvKiogRW5kIENhbGwga2V5LiAqLwogICAgQUtFWUNPREVfRU5EQ0FMTCAgICAgICAgID0gNiwKICAgIC8qKiAnMCcga2V5LiAqLwogICAgQUtFWUNPREVfMCAgICAgICAgICAgICAgID0gNywKICAgIC8qKiAnMScga2V5LiAqLwogICAgQUtFWUNPREVfMSAgICAgICAgICAgICAgID0gOCwKICAgIC8qKiAnMicga2V5LiAqLwogICAgQUtFWUNPREVfMiAgICAgICAgICAgICAgID0gOSwKICAgIC8qKiAnMycga2V5LiAqLwogICAgQUtFWUNPREVfMyAgICAgICAgICAgICAgID0gMTAsCiAgICAvKiogJzQnIGtleS4gKi8KICAgIEFLRVlDT0RFXzQgICAgICAgICAgICAgICA9IDExLAogICAgLyoqICc1JyBrZXkuICovCiAgICBBS0VZQ09ERV81ICAgICAgICAgICAgICAgPSAxMiwKICAgIC8qKiAnNicga2V5LiAqLwogICAgQUtFWUNPREVfNiAgICAgICAgICAgICAgID0gMTMsCiAgICAvKiogJzcnIGtleS4gKi8KICAgIEFLRVlDT0RFXzcgICAgICAgICAgICAgICA9IDE0LAogICAgLyoqICc4JyBrZXkuICovCiAgICBBS0VZQ09ERV84ICAgICAgICAgICAgICAgPSAxNSwKICAgIC8qKiAnOScga2V5LiAqLwogICAgQUtFWUNPREVfOSAgICAgICAgICAgICAgID0gMTYsCiAgICAvKiogJyonIGtleS4gKi8KICAgIEFLRVlDT0RFX1NUQVIgICAgICAgICAgICA9IDE3LAogICAgLyoqICcjJyBrZXkuICovCiAgICBBS0VZQ09ERV9QT1VORCAgICAgICAgICAgPSAxOCwKICAgIC8qKiBEaXJlY3Rpb25hbCBQYWQgVXAga2V5LgogICAgICogTWF5IGFsc28gYmUgc3ludGhlc2l6ZWQgZnJvbSB0cmFja2JhbGwgbW90aW9ucy4gKi8KICAgIEFLRVlDT0RFX0RQQURfVVAgICAgICAgICA9IDE5LAogICAgLyoqIERpcmVjdGlvbmFsIFBhZCBEb3duIGtleS4KICAgICAqIE1heSBhbHNvIGJlIHN5bnRoZXNpemVkIGZyb20gdHJhY2tiYWxsIG1vdGlvbnMuICovCiAgICBBS0VZQ09ERV9EUEFEX0RPV04gICAgICAgPSAyMCwKICAgIC8qKiBEaXJlY3Rpb25hbCBQYWQgTGVmdCBrZXkuCiAgICAgKiBNYXkgYWxzbyBiZSBzeW50aGVzaXplZCBmcm9tIHRyYWNrYmFsbCBtb3Rpb25zLiAqLwogICAgQUtFWUNPREVfRFBBRF9MRUZUICAgICAgID0gMjEsCiAgICAvKiogRGlyZWN0aW9uYWwgUGFkIFJpZ2h0IGtleS4KICAgICAqIE1heSBhbHNvIGJlIHN5bnRoZXNpemVkIGZyb20gdHJhY2tiYWxsIG1vdGlvbnMuICovCiAgICBBS0VZQ09ERV9EUEFEX1JJR0hUICAgICAgPSAyMiwKICAgIC8qKiBEaXJlY3Rpb25hbCBQYWQgQ2VudGVyIGtleS4KICAgICAqIE1heSBhbHNvIGJlIHN5bnRoZXNpemVkIGZyb20gdHJhY2tiYWxsIG1vdGlvbnMuICovCiAgICBBS0VZQ09ERV9EUEFEX0NFTlRFUiAgICAgPSAyMywKICAgIC8qKiBWb2x1bWUgVXAga2V5LgogICAgICogQWRqdXN0cyB0aGUgc3BlYWtlciB2b2x1bWUgdXAuICovCiAgICBBS0VZQ09ERV9WT0xVTUVfVVAgICAgICAgPSAyNCwKICAgIC8qKiBWb2x1bWUgRG93biBrZXkuCiAgICAgKiBBZGp1c3RzIHRoZSBzcGVha2VyI false -f 50331648![alt](url)
+# Network-Location
+
+### AMap UnifiedNlp Backend | [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.gitlab.fasheng.nlp.amap) | [GitLab](https://gitlab.com/fasheng/amap-nlp-backend)
+Uses the AMap Location API (a popular location service in China) to resolve locations. The database is proprietary.
+
+### AppleWifiNlpBackend | [F-Droid](https://f-droid.org/packages/org.microg.nlp.backend.apple) | [GitHub](https://github.com/microg/AppleWifiNlpBackend)
+Uses Apple's service to resolve Wi-Fi locations. It has excellent coverage but the database is proprietary.
+
+### Baidu UnifiedNlp Backend | [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.gitlab.fasheng.nlp.baidu) | [GitLab](https://gitlab.com/fasheng/baidu-nlp-backend)
+Uses the Baidu Location API (another popular location service in China) to resolve locations. The database is proprietary. 
+
+### Déjà Vu Location Service | [F-Droid](https://f-droid.org/packages/org.fitchfamily.android.dejavu) | [GitHub](https://github.com/n76/DejaVu)
+Uses locally acquired WLAN/WiFi AP and mobile/cellular tower data to resolve user location.
+
+### LocalGSMBackend | [F-Droid](https://f-droid.org/packages/org.fitchfamily.android.gsmlocation) | [GitHub](https://gitlab.com/deveee/Local-GSM-Backend)
+Local location provider for GSM cells. It works offline by downloading freely licensed database files from Mozilla, OpenCellID, or lacells.db.
+
+### LocalGSMLocationProvider | *Last update: 2014* | [F-Droid](https://f-droid.org/packages/org.gfd.gsmlocation) | [GitHub](https://github.com/rtreffer/LocalGSMLocationProvider)
+Local opencellid based location provider backend. Has been surpassed by LocalGSMBackend which also has an OpenCellID option
+
+### Local NLP Backend - A Déjà Vu Fork | [F-Droid](https://f-droid.org/packages/helium314.localbackend) | [GitHub](https://github.com/Helium314/Local-NLP-Backend)
+Fork of the Déjà Vu NLP Backend with some improvements and some crude UI for configuration and importing / exporting data.
+
+### LocalWifiNlpBackend | [F-Droid](https://f-droid.org/packages/org.fitchfamily.android.wifi_backend) | [GitHub](https://github.com/n76/wifi_backend)
+Local location provider for Wi-Fi APs using on-phone generated database.
+
+### Merged WiFi UnifiedNlp Backend - | [F-Droid](https://f-droid.org/packages/info.spotcomms.wlanbackend) | [GitHub](https://github.com/Divested-Mobile/WLANBackend) | [GitLab](https://gitlab.com/divested-mobile/wlanbackend)
+Uses a CSV database generated by [WiFiDatabaseMerger](https://gitlab.com/divested-mobile/wifidatabasemerger) to provide location.
+
+### MozillaNlpBackend | [F-Droid](https://f-droid.org/packages/org.microg.nlp.backend.ichnaea) | [GitHub](https://github.com/microg/IchnaeaNlpBackend)
+Uses the Mozilla Location Service to resolve user location. The coverage is OK. Only the cell tower database is free.
+
+### OpenWlanMapNlpBackend | *Last updated: 2015* | [GitHub](https://github.com/microg/OpenWlanMapNlpBackend)
+Uses OpenWlanMap.org to resolve user location but the NLP backend did not reach release-quality, yet. Users interested in a freely licensed and downloadable database for offline use should stick with Radiocells for now.
+
+### Radiocells.org UnifiedNlp Backend | [F-Droid](https://f-droid.org/packages/org.openbmap.unifiedNlp) | [GitHub](https://github.com/wish7code/org.openbmap.unifiedNlpProvider)
+Uses [Radiocells.org](https://radiocells.org/) to resolve user location. Community-created, freely licensed database that can optionally be downloaded for offline operation. The coverage [varies from country to country](https://radiocells.org/stats/countries) (it's best in central Europe).
+
+### Trains UnifiedNLP | [F-Droid](https://f-droid.org/packages/de.sorunome.unifiednlp.trains) | [GitLab](https://gitlab.com/Sorunome/trains-unifiednlp)
+Detects if you are connected to a trains wifi (Europe, but not all networks are supported) and, if so, provides the location data provided by the train to your android phone.
+
+# Geocoding
+
+### NominatimGeocoderBackend | [F-Droid](https://f-droid.org/packages/org.microg.nlp.backend.nominatim) | [GitHub](https://github.com/microg/NominatimGeocoderService)
+Address lookup backend using OpenStreetMap Nominatim service.
+
+# Testing
+
+### My Location | [F-Droid](https://f-droid.org/packages/com.mirfatif.mylocation) | [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.mirfatif.mylocation) | [GitHub](https://github.com/mirfatif/MyLocation)
+Shows your current location as seen by GPS, Network Location and UnifiedNLP
+
+### Location Provider Debugger | [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/com.michaelfotiadis.locationmanagerviewer) | [GitHub](https://github.com/MikeFot/Android--Location-Manager-Viewer)
+
